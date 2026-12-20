@@ -1,1 +1,26 @@
-<p>policies works!</p>
+<section id="politicas" class="policies">
+  <h2 class="section-title">Políticas de Citas</h2>
+  <p class="section-subtitle">Para brindarte siempre la mejor atención</p>
+  <div class="policies-list">
+    @for (policy of policies(); track policy.id){
+    <div class="policy-item">
+        <button class="policy-header" (click)="toggle(policy.id)">
+            <span>
+                {{policy.title}}
+            </span>
+            <span class="icon">
+                {{openId()===policy.id ? '-': '+'}}
+            </span>
+        </button>
+
+        @if (openId()===policy.id){
+            <p class="policy-content">
+                {{policy.content}}
+            </p>
+        }
+    </div>
+}
+  </div>
+</section>
+
+
