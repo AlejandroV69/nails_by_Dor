@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, signal } from '@angular/core';
+import { NAILS_SERVICES } from '../../../../core/data/services.data';
+
 
 @Component({
   selector: 'app-services-list',
@@ -6,4 +8,6 @@ import { Component } from '@angular/core';
   templateUrl: './services-list.html',
   styleUrl: './services-list.css',
 })
-export class ServicesList {}
+export class ServicesList {
+  protected readonly services = signal(NAILS_SERVICES);
+}

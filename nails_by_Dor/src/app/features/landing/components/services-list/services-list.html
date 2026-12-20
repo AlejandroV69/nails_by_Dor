@@ -1,1 +1,19 @@
-<p>services-list works!</p>
+<section id="servicios" class="services">
+    <h2 class="section-title">
+        Servicios
+    </h2>
+    <p class="section-subtitle">
+        Cuidado, detalle y acabados duraderos
+    </p>
+    <div class="services-grid">
+        @for (service of services(); track service.id) {
+            <article class="service-card">
+                <div class="card-header">
+                    <h3>{{service.name}}</h3>
+                    <span class="price">{{service.price}}</span>
+                </div>
+                <p class="description">{{service.description}}</p>
+            </article>
+        }
+    </div>
+</section>
