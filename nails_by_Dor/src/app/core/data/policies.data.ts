@@ -39,7 +39,7 @@ export const POLICIES: Policy[]=[
      {
         id:'garantia',
         title:'Garantía',
-        content: 'Cualquier desprendimiento o detalle atribuible a la aplicación se revisa dentro de los primeros 3 días posteriores al servicio..'
+        content: 'Cualquier desprendimiento o detalle atribuible a la aplicación se revisa dentro las 24 horas posteriores al servicio..'
     }
 
     
